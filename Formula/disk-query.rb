@@ -10,23 +10,23 @@ class DiskQuery < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/revofusion/disk-query/releases/download/v0.2.16/dq-aarch64-apple-darwin.tar.gz"
-      sha256 "18cd611b03d478e70571fc6efb6bb15b7ac9f9ab4ed746e857d6522ecd9d374e"
+      url "https://github.com/revofusion/disk-query/releases/download/v0.2.17/dq-aarch64-apple-darwin.tar.gz"
+      sha256 "3724f3bc4d89db9889464ebd6e6dac979e7c3872af22bc1cba7fbd588add4bf1"
     end
     on_intel do
-      url "https://github.com/revofusion/disk-query/releases/download/v0.2.16/dq-x86_64-apple-darwin.tar.gz"
-      sha256 "0c32ff30e0d1fdf11412e081417ccd27a13c7dcb671b9435f202b29ba262b7b7"
+      url "https://github.com/revofusion/disk-query/releases/download/v0.2.17/dq-x86_64-apple-darwin.tar.gz"
+      sha256 "6c323f83aa2f8f0b20c9eecf89582ed04fa9c050ef7f10426f5da14865545cea"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/revofusion/disk-query/releases/download/v0.2.16/dq-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d7888475a7771cc518aa2e09b58459c26b0e19fbf87e4e529ba10b8088bb77c4"
+      url "https://github.com/revofusion/disk-query/releases/download/v0.2.17/dq-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "908cb8aa473bfb14367412b3b3e7a3446f6536ef3b8d0d5b98f31e6d4b3dbac9"
     end
     on_intel do
-      url "https://github.com/revofusion/disk-query/releases/download/v0.2.16/dq-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0210c8ff5a79715365ae30e3c0b1b7e15568b2b376c71e5d225d177ee5212be5"
+      url "https://github.com/revofusion/disk-query/releases/download/v0.2.17/dq-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b961010bb9c2c3102f2c765bc3ee326ecb7af8aea800e932a94ada67c892eb04"
     end
   end
 
